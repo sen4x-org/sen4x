@@ -1456,7 +1456,7 @@ where "GeomValid"
 
         if self.working_path != self.lpis_path:
             print("Moving exported table")
-            shutil.copy2(gpkg_working, gpkg)
+            shutil.copy2(lpis_gpkg_working, lpis_gpkg)
 
         with self.get_connection() as conn, conn.cursor() as cursor:
             query = SQL(
