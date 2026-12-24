@@ -590,7 +590,7 @@ def main_run(configFile, segmentsFile, data_x_detection, data_x_model, outputDir
              seg_parcel_id_attribute=None, outputShapeFile=None,
              do_cmpl=False, test=False):
 
-    config = configparser.ConfigParser()
+    config = ConfigParser()
     config.read(configFile)
 
     re_compile = "(S2AGRI_L3B[A-Z]*_([A-Z]{5,11})_A([0-9]{8})T([0-9]{6})_T([0-9]{2}[A-Z]{3})\.)"

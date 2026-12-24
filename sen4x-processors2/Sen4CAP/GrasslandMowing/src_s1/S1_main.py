@@ -499,7 +499,7 @@ def main_run(configFile, segmentsFile, data_x_detection, outputDir, new_acq_date
              seg_parcel_id_attribute=None, tr_parcel_id_attribute=None, outputShapeFile=None,
              do_cmpl=False, test=False):
 
-    config = configparser.ConfigParser()
+    config = ConfigParser()
     config.read(configFile)
 
     re_compile = "(SEN4CAP_L2A_(S[0-9]{1,2})_V([0-9]{8})T([0-9]{6})_([0-9]{8})T([0-9]{6})_([VH]{2})_([0-9]{3})_(?:.+)?(AMP|COHE)\.)"
@@ -647,7 +647,7 @@ def getPathsAndOrbits(s4cConfig, products) :
 
     print ("Config file is {}".format(s4cConfig.config_file))
     
-    config = configparser.ConfigParser()
+    config = ConfigParser()
     config.read(s4cConfig.config_file)
     
     orbit_list_filter = None
