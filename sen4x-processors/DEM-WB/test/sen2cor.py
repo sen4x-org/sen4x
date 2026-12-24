@@ -1173,7 +1173,7 @@ if l1c_baseline_number < 205:
 if (l1c_baseline_number >= 400):
     if (sen2cor_major_nb < 2) or ((sen2cor_major_nb == 2) and (sen2cor_medium_nb < 10)):       
         l2a_log.error("L1C products with baseline >= 400 can only be processed with sen2cor versions equal or higher than 2.10", print_msg=True)
-    os._exit(1)
+        os._exit(1)
 
 #match sen2cor version with home folder
 sen2cor_home = None
@@ -1189,7 +1189,7 @@ if (sen2cor_major_nb == 2):
 
 if not sen2cor_home:
     l2a_log.error("The sen2cor image provided is not supported", print_msg=True)
-    os_exit(1)
+    os._exit(1)
 l2a_log.debug("Using dir {} as sen2cor home".format(sen2cor_home))
 
 docker_dem_path = os.path.join(sen2cor_home, "dem/srtm/")
